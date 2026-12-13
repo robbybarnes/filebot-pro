@@ -1,3 +1,8 @@
+> **Personal macOS version**
+> [FileBot Native](NATIVE.md) is the Swift 6 and SwiftUI app in this checkout. Run
+> `./script/build_and_run.sh` to build and open it. The rest of this README describes
+> the original cross-platform application, retained here as a reference.
+
 <p align="center">
   <img src="packaging/icons/filebot-pro.png" width="112" alt="FileBot Pro logo">
 </p>

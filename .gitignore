@@ -44,3 +44,8 @@ packaging/linux/apt/worker/.wrangler/
 *.pem
 *.key
 *.p12
+
+# Native macOS app
+/.build/
+/.swiftpm/
+/dist/
